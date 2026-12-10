@@ -1,0 +1,10 @@
+{
+  "name": "DJINGAREY ÉCONOMIE",
+  "short_name": "Djingarey Éco",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f6f8",
+  "theme_color": "#10263d",
+  "description": "Apprendre, comprendre et partager l'économie.",
+  "icons": [{"src":"assets/icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
